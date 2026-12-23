@@ -1,2 +1,2 @@
-# algo-tennis-releves
-Algo Tennis : relevés du jour (prévisions du moteur)
+# Algo Tennis : relevés
+Prévisions du moteur (estimations, sans garantie), audits et appli. Usage personnel, non commercial.
